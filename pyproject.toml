@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datalens-toolkit"
+version = "0.1.0"
+description = "A lightweight Python toolkit for data quality analysis and cleaning."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "DataLens contributors" }]
+dependencies = ["pandas>=2.0,<4.0"]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.30,<2.0", "openpyxl>=3.1,<4.0"]
+dev = ["pytest>=8.0,<10.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
