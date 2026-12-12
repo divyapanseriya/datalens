@@ -1,0 +1,6 @@
+order_id,region,product,quantity,revenue
+1001,West,Notebook,3,45.00
+1002,East,Pen,10,12.50
+1003,North,Backpack,1,39.99
+1004,West,Pen,5,6.25
+1005,South,Notebook,2,30.00
